@@ -162,12 +162,12 @@ body.lock{overflow:hidden}
 #one .ri .bd{display:inline-block;margin-left:6px;padding:0 8px;border:1px solid #e2b765;border-radius:99px;font-size:.78rem;opacity:.9}
 
 #one .gf{margin:6px 0 2px}#one .gf p{margin:0 4px 8px;font-size:.95rem;line-height:1.35;opacity:.9}
-#one .rk{display:flex;align-items:center;gap:10px;justify-content:space-between;text-align:left;border:1px solid #e2b765aa;border-radius:12px;background:#2a0710aa;padding:10px 12px;margin:8px 0}
-#one .rk .bn{font:700 1.15rem 'Cormorant Garamond',serif;color:#f6dd9f;letter-spacing:.02em}
-#one .rk .an{font-size:.92rem;opacity:.9;margin-top:1px}
-#one .rk .no{font:700 1.2rem/1.2 'Cormorant Garamond',serif;letter-spacing:.08em;color:#fff4de;margin-top:3px;overflow-wrap:anywhere}
-#one .rk .cp{flex:none;width:42px;height:42px;display:flex;align-items:center;justify-content:center;border:1.5px solid #e2b765;border-radius:50%;background:#2a0710;color:#f6dd9f;cursor:pointer;padding:0}
-#one .rk .cp svg{width:20px;height:20px}#one .rk .cp.ok{background:linear-gradient(#f6dd9f,#c99a45);color:#3a0912}
+#one .rk{display:flex;align-items:center;gap:8px;justify-content:space-between;text-align:left;border:1px solid #e2b76566;border-radius:10px;background:#2a071055;padding:6px 10px;margin:5px 0}
+#one .rk .bn{font:600 .8rem 'Cormorant Garamond',serif;color:#f6dd9f;letter-spacing:.02em;opacity:.85}
+#one .rk .an{font-size:.72rem;opacity:.7;margin-top:0}
+#one .rk .no{font:600 .88rem/1.2 'Cormorant Garamond',serif;letter-spacing:.06em;color:#fff4de;opacity:.85;margin-top:2px;overflow-wrap:anywhere}
+#one .rk .cp{flex:none;width:30px;height:30px;display:flex;align-items:center;justify-content:center;border:1.5px solid #e2b765;border-radius:50%;background:#2a0710;color:#f6dd9f;cursor:pointer;padding:0}
+#one .rk .cp svg{width:14px;height:14px}#one .rk .cp.ok{background:linear-gradient(#f6dd9f,#c99a45);color:#3a0912}
 #one .rk .cp .ck{display:none}#one .rk .cp.ok .ck{display:block}#one .rk .cp.ok .cc{display:none}
 </style></head><body>
 <div id="app"></div><div id="ui"></div><div id="cv"></div>
@@ -265,11 +265,11 @@ document.getElementById('app').innerHTML=defs()+
 <div class="box"><div class="cz sm">${esc(t.res_j)}</div><div class="wk">${esc(t.res_w)}</div><div class="tp">${esc(t.lok2_n)}</div><div class="ad">${esc(t.lok2_a)}</div><a class="btn mini" href="${esc(t.maps2)}" target="_blank" rel="noopener">Buka Peta</a></div>
 </div>
 <div class="pn it" style="margin:8px 0 0">${esc(t.kel)}</div>
-${gift()}
 <div class="hr"></div>
 <div class="cz tg" style="margin:6px 0">Konfirmasi Kehadiran</div>
 ${done?thanks:`<div class="rf"><input id="r_n" placeholder="Nama Anda"${GN?` value="${esc(GN)}" readonly`:''}><input type="hidden" id="r_s" value="Hadir"><div class="st"><button type="button" data-st="Hadir" class="sel">Hadir</button><button type="button" data-st="Tidak Hadir">Tidak Hadir</button><button type="button" data-st="Masih Ragu">Masih Ragu</button></div><textarea id="r_u" rows="2" placeholder="Ucapan &amp; doa"></textarea><button class="btn" data-rsvp>Kirim Konfirmasi</button></div>`}
 <div class="hr"></div><div class="cz tg" style="margin:6px 0">Ucapan &amp; Doa</div><div id="rsvpList" class="rl"><div class="pn it">Memuat…</div></div>
+${gift()}
 </div></section>`;
 if(ed)document.querySelectorAll('[data-vt]').forEach(e=>e.setAttribute('contenteditable','plaintext-only'));
 wind();loadRsvp()}
